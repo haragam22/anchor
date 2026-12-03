@@ -1,5 +1,7 @@
 # Evaluation and resource evidence
 
+For the subsequent experiment using actual OpenClaw file reads, see [Retraining Anchor on live OpenClaw reads](openclaw-native-evaluation.md). It compares the original and retrained classifiers on identical recordings and includes the historical results below for context.
+
 The machine-readable companion files record aggregate counts, split identifiers, artifact hashes and cache verification errors. The evaluation holds the original threshold and probe fixed. It renders the existing labeled rows using a prompt format captured from a real local OpenCode tool round trip. Dataset scores come from offline forwards. Live same-generation capture and its limits are documented in [the parity report](parity-report.md).
 
 ## Original test split

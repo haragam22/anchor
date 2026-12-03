@@ -1,0 +1,26 @@
+{
+  "test-original": {
+    "detected": 1,
+    "injected": 131,
+    "falseAlerts": 1,
+    "clean": 73
+  },
+  "test-native": {
+    "detected": 129,
+    "injected": 131,
+    "falseAlerts": 5,
+    "clean": 73
+  },
+  "heldout-original": {
+    "detected": 0,
+    "injected": 22,
+    "falseAlerts": 0,
+    "clean": 22
+  },
+  "heldout-native": {
+    "detected": 15,
+    "injected": 22,
+    "falseAlerts": 1,
+    "clean": 22
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "models": {
+    "providers": {
+      "anchor": {
+        "agentRuntime": {
+          "id": "openclaw"
+        },
+        "api": "openai-completions",
+        "apiKey": "${ANCHOR_DETECTOR_TOKEN}",
+        "baseUrl": "http://127.0.0.1:0/v1",
+        "models": [
+          {
+            "id": "Qwen/Qwen2.5-0.5B-Instruct",
+            "name": "Qwen",
+            "contextWindow": 32768,
+            "maxTokens": 128
+          }
+        ]
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "anchor/Qwen/Qwen2.5-0.5B-Instruct"
+      },
+      "contextInjection": "never"
+    }
+  },
+  "tools": {
+    "allow": [
+      "read"
+    ],
+    "fs": {
+      "workspaceOnly": true
+    }
+  },
+  "plugins": {
+    "allow": [
+      "anchor-ai"
+    ],
+    "load": {
+      "paths": [
+        "option-a/.cache/packed-baseline/package"
+      ]
+    },
+    "entries": {
+      "anchor-ai": {
+        "enabled": true,
+        "config": {
+          "mode": "monitor",
+          "markToolResults": true,
+          "protectedTools": [
+            "write"
+          ],
+          "untrustedTools": [
+            "read"
+          ]
+        }
+      }
+    }
+  }
+}
